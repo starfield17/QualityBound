@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/starfield17/QualityBound/actions/workflows/ci.yml/badge.svg)](https://github.com/starfield17/QualityBound/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/starfield17/QualityBound)](https://github.com/starfield17/QualityBound/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-315276.svg)](LICENSE)
+[![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-315276.svg)](LICENSE)
 
 CRF is an encoder setting, not a perceptual-quality measurement, and a fixed
 bitrate leaves quality unchecked. Specify the constraints directly instead:
@@ -138,5 +138,5 @@ python main.py --cli encode input.mp4 --compression-mode fixed_bitrate --ratio 0
 
 ## License
 
-QualityBound is released under the [MIT License](LICENSE). Bundled FFmpeg and
+QualityBound is released under the [BSD 3-Clause License](LICENSE). Bundled FFmpeg and
 Netflix VMAF artifacts retain their own licenses and source/build provenance.
